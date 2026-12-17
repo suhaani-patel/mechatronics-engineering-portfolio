@@ -79,3 +79,14 @@ Practical networking exercises involving network topology design, IP addressing,
 ---
 
 *This portfolio is a continuous record of my engineering development, projects and learning.*
+
+
+## 🧪 Engineering Development Log
+
+This section documents my ongoing technical learning,
+engineering experiments and practical development.
+
+### December 2026
+- Created my engineering portfolio using GitHub.
+- Set up GitHub Desktop and learned repository management.
+- Started learning version control with Git.
